@@ -20,7 +20,9 @@ Lunch and networking: 12 pm – 1 pm
 
 Case Studies: 1 pm - 4 pm
 
-## Wednesday 8/21:  9 am – 1 pm
+## Wednesday 8/21/19 
+
+9 am – 1 pm
 
 - Running through sequence processing pipeline
 - Data visualization
