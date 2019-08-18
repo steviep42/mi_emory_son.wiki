@@ -6,7 +6,7 @@ The event will be structured into 50 minutes modules involving the topics given 
 
 ## Schedule 
 
-## Tuesday 8/20/19
+### Tuesday 8/20/19
 
 Morning Session: 9 am - 12 pm
 
@@ -22,7 +22,7 @@ Lunch and networking: 12 pm – 1 pm
 
 Afternoon Session / Case Studies: 1 pm - 4 pm
 
-## Wednesday 8/21/19 
+### Wednesday 8/21/19 
 
 Morning Session: 9 am – 1 pm
 
