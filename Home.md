@@ -20,6 +20,7 @@ The event will be structured into 50 minutes modules involving the topics given 
 
 *Lunch and networking: 12 pm – 1 pm*
 
+These readings may be found [here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
 *Afternoon Session / Case Studies: 1 pm - 4 pm*
 
 1) Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort
