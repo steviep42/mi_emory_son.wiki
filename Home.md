@@ -6,7 +6,7 @@ This Wiki is in support of the Microbiome Insights seminar taking place in Room 
 
 ## Tuesday 8/20/19
 
-First Session: 9 a.m.  12 p.m.
+Morning Session: 9 a.m. - 12 p.m.
 
  - Intro & metadata coordination
  - Experimental design
@@ -18,11 +18,11 @@ First Session: 9 a.m.  12 p.m.
 
 Lunch and networking: 12 pm – 1 pm 
 
-Case Studies: 1 pm - 4 pm
+Afternoon Session / Case Studies: 1 pm - 4 pm
 
 ## Wednesday 8/21/19 
 
-9 am – 1 pm
+Morning Session: 9 am – 1 pm
 
 - Running through sequence processing pipeline
 - Data visualization
