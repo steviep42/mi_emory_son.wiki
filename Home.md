@@ -22,7 +22,7 @@ The event will be structured into 50 minutes modules involving the topics given 
 
 **Afternoon Session / Case Studies: 1 pm - 4 pm**
 
-These following articles in support of the case studies may be found [here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
+The following articles in support of the the case studies may be found [here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
 
 *Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort.* Maggie A. Stanislawski, Dana Dabelea, Brandie D. Wagner, Nina Iszatt, Cecilie Dahl, Marci K. Sontag, Rob Knight, Catherine A. Lozupone, Merete Eggesbø
 
