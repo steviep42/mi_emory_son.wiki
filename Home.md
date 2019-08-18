@@ -18,9 +18,9 @@ The event will be structured into 50 minutes modules involving the topics given 
  - 16S versus whole genome sequencing
  - Challenges with OTU selection
 
-Lunch and networking: 12 pm – 1 pm 
+*Lunch and networking: 12 pm – 1 pm*
 
-Afternoon Session / Case Studies: 1 pm - 4 pm
+*Afternoon Session / Case Studies: 1 pm - 4 pm*
 
 1) Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort
 
@@ -31,7 +31,7 @@ Afternoon Session / Case Studies: 1 pm - 4 pm
 
 ### Wednesday 8/21/19 
 
-Morning Session: 9 am – 1 pm
+*Morning Session / Conclusion*: 9 am – 1 pm
 
 - Running through sequence processing pipeline
 - Data visualization
