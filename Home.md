@@ -1,8 +1,8 @@
 ## Welcome to the Microbiome Insights Seminar Wiki !
 
-This Wiki is in support of the [Microbiome Insights](https://microbiomeinsights.com/) seminar taking place in Room 112 of the Emory School of Nursing on Tuesday August the 20th - 21st. An approximate schedule is listed below. There are some readings which can be [accessed here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
+This Wiki is in support of the [Microbiome Insights](https://microbiomeinsights.com/) seminar taking place in Room 112 of the Emory School of Nursing on Tuesday August the 20th through the 21st. An approximate schedule is listed below. There are some supporting readings which can be [accessed here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
 
-The event will be structured into 50 minutes modules involving the topics given below with breaks in between. Depending on time, the Metagenomics component will be delivered either on the 20th in the afternoon or on the 21st. 
+The event will be structured into 50 minutes modules involving the topics given below with time for breaks.  Depending on available time, the Metagenomics component will be delivered either in the afternoon of the 20th or on the 21st. 
 
 ## Schedule 
 
