@@ -6,7 +6,7 @@ This Wiki is in support of the Microbiome Insights seminar taking place in Room 
 
 ## Tuesday 8/20/19
 
-Morning Session: 9 a.m. - 12 p.m.
+Morning Session: 9 am - 12 pm
 
  - Intro & metadata coordination
  - Experimental design
