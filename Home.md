@@ -18,7 +18,7 @@ The event will be structured into 50 minutes modules involving the topics given 
  - 16S versus whole genome sequencing
  - Challenges with OTU selection
 
-**Lunch and networking: 12 pm – 1 pm**
+**Lunch and Networking: 12 pm – 1 pm**
 
 **Afternoon Session / Case Studies: 1 pm - 4 pm**
 
