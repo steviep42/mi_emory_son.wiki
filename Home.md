@@ -18,9 +18,9 @@ The event will be structured into 50 minutes modules involving the topics given 
  - 16S versus whole genome sequencing
  - Challenges with OTU selection
 
-*Lunch and networking: 12 pm – 1 pm*
+**Lunch and networking: 12 pm – 1 pm**
 
-*Afternoon Session / Case Studies: 1 pm - 4 pm*
+**Afternoon Session / Case Studies: 1 pm - 4 pm**
 
 These following articles in support of the case studies may be found [here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
 
@@ -35,7 +35,7 @@ Yang, I., Knight, A. K., Dunlop, A. L., & Corwin, E. J.
 
 ## Wednesday 8/21/19 
 
-*Morning Session / Conclusion*: 9 am – 1 pm
+**Morning Session / Conclusion: 9 am – 1 pm**
 
 - Running through sequence processing pipeline
 - Data visualization
