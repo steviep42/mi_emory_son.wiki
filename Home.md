@@ -31,7 +31,9 @@ Peter J. Turnbaugh, Ruth E. Ley, Michael A. Mahowald, Vincent Magrini, Elaine R.
 
 *Characterizing the Subgingival Microbiome of Pregnant African American Women.* 
 Yang, I., Knight, A. K., Dunlop, A. L., & Corwin, E. J.
- 
+
+*Bioconductor Workflow for Microbiome Data Analysis: from raw reads to community analyses*
+Ben J. Callahan1, Kris Sankaran1, Julia A. Fukuyama1, Paul J. McMurdie 
 
 ## Wednesday 8/21/19 
 
