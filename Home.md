@@ -22,6 +22,13 @@ Lunch and networking: 12 pm – 1 pm
 
 Afternoon Session / Case Studies: 1 pm - 4 pm
 
+1) Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort
+
+2) An obesity-associated gut microbiome with increased capacity for energy harvest
+
+3) Characterizing the Subgingival Microbiome of Pregnant African American Women. 
+ 
+
 ### Wednesday 8/21/19 
 
 Morning Session: 9 am – 1 pm
