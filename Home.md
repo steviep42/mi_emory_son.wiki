@@ -8,7 +8,7 @@ The event will be structured into 50 minutes modules involving the topics given 
 
 ### Tuesday 8/20/19
 
-Morning Session: 9 am - 12 pm
+*Morning Session: 9 am - 12 pm*
 
  - Intro & metadata coordination
  - Experimental design
