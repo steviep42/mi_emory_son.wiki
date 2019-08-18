@@ -24,11 +24,13 @@ The event will be structured into 50 minutes modules involving the topics given 
 
 These following articles in support of the case studies may be found [here](https://github.com/steviep42/mi_emory_son/tree/master/Readings)
 
-     Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort
+*Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort.* Maggie A. Stanislawski, Dana Dabelea, Brandie D. Wagner, Nina Iszatt, Cecilie Dahl, Marci K. Sontag, Rob Knight, Catherine A. Lozupone, Merete Eggesbø
 
-     An obesity-associated gut microbiome with increased capacity for energy harvest
+*An obesity-associated gut microbiome with increased capacity for energy harvest.*
+Peter J. Turnbaugh1, Ruth E. Ley1, Michael A. Mahowald1, Vincent Magrini2, Elaine R. Mardis1,2 & Jeffrey I. Gordon1
 
-     Characterizing the Subgingival Microbiome of Pregnant African American Women. 
+*Characterizing the Subgingival Microbiome of Pregnant African American Women.* 
+Yang, I., Knight, A. K., Dunlop, A. L., & Corwin, E. J.
  
 
 ### Wednesday 8/21/19 
