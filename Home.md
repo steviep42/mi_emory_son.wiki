@@ -1,6 +1,6 @@
 ## Welcome to the Microbiome Insights Seminar Wiki !
 
-This Wiki is in support of the [Microbiome Insights](https://microbiomeinsights.com/) seminar taking place in Room 112 of the Emory School of Nursing on Tuesday August the 20th - 21st. An approximate schedule is listed below. There are some readings which can be accessed [here]([readings](https://microbiomeinsights.com/)
+This Wiki is in support of the [Microbiome Insights](https://microbiomeinsights.com/) seminar taking place in Room 112 of the Emory School of Nursing on Tuesday August the 20th - 21st. An approximate schedule is listed below. There are some readings which can be accessed [here](readings](https://microbiomeinsights.com/)
 
 ## Schedule 
 
