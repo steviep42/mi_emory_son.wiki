@@ -4,15 +4,15 @@ This Wiki is in support of the Microbiome Insights taking place in Room 112 of t
 
 ## Schedule Tuesday 8/20/19
 
-9 a.m. - 12 p.m.
+First Session: 9 a.m.  12 p.m.
 
-1.       Intro & metadata coordination
-2.       Experimental design
-3.       Sample handling and sequencing strategy
-4.       Sources of error and bias along workflow
-5.       Best practices fo quality control, validation and standardization
-6.       16S versus whole genome sequencing
-7.       Challenges with OTU selection
+ - Intro & metadata coordination
+ - Experimental design
+ - Sample handling and sequencing strategy
+ - Sources of error and bias along workflow
+ - Best practices fo quality control, validation and standardization
+ - 16S versus whole genome sequencing
+ - Challenges with OTU selection
 
 12 pm – 1 pm – Lunch and networking
 
