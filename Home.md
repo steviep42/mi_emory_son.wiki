@@ -27,7 +27,7 @@ The following articles in support of the the case studies may be found [here](ht
 *Gut Microbiota in the First 2 Years of Life and the Association with Body Mass Index at Age 12 in a Norwegian Birth Cohort.* Maggie A. Stanislawski, Dana Dabelea, Brandie D. Wagner, Nina Iszatt, Cecilie Dahl, Marci K. Sontag, Rob Knight, Catherine A. Lozupone, Merete Eggesbø
 
 *An obesity-associated gut microbiome with increased capacity for energy harvest.*
-Peter J. Turnbaugh1, Ruth E. Ley1, Michael A. Mahowald1, Vincent Magrini2, Elaine R. Mardis1,2 & Jeffrey I. Gordon1
+Peter J. Turnbaugh, Ruth E. Ley, Michael A. Mahowald, Vincent Magrini, Elaine R. Mardis & Jeffrey I. Gordon
 
 *Characterizing the Subgingival Microbiome of Pregnant African American Women.* 
 Yang, I., Knight, A. K., Dunlop, A. L., & Corwin, E. J.
