@@ -37,6 +37,8 @@ Ben J. Callahan, Kris Sankaran, Julia A. Fukuyama, Paul J. McMurdie
 
 **Morning Session / Conclusion: 9 am – 1 pm**
 
+Please bring a printed copy (if possible) of a figure from your own work, or from a journal (e.g., mSystems, mSphere, or other open-access journals are a good place to start).
+
 - Running through sequence processing pipeline
 - Data visualization
 - Group mini projects
