@@ -6,7 +6,7 @@ The event will be structured into 50 minutes modules involving the topics given 
 
 ## Schedule 
 
-### Tuesday 8/20/19
+## Tuesday 8/20/19
 
 *Morning Session: 9 am - 12 pm*
 
@@ -33,7 +33,7 @@ Peter J. Turnbaugh1, Ruth E. Ley1, Michael A. Mahowald1, Vincent Magrini2, Elain
 Yang, I., Knight, A. K., Dunlop, A. L., & Corwin, E. J.
  
 
-### Wednesday 8/21/19 
+## Wednesday 8/21/19 
 
 *Morning Session / Conclusion*: 9 am – 1 pm
 
