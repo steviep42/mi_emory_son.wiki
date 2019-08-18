@@ -14,13 +14,12 @@ First Session: 9 a.m.  12 p.m.
  - 16S versus whole genome sequencing
  - Challenges with OTU selection
 
-12 pm – 1 pm – Lunch and networking
+Lunch and networking: 12 pm – 1 pm 
 
-1 pm - 4 pm
-        Case studies
+Case Studies: 1 pm - 4 pm
 
 ## Wednesday 8/21:  9 am – 1 pm
 
-1.       Running through sequence processing pipeline
-2.       Data visualization
-3.       Group mini projects
+- Running through sequence processing pipeline
+- Data visualization
+- Group mini projects
