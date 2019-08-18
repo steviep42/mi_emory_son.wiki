@@ -33,7 +33,7 @@ Peter J. Turnbaugh, Ruth E. Ley, Michael A. Mahowald, Vincent Magrini, Elaine R.
 Yang, I., Knight, A. K., Dunlop, A. L., & Corwin, E. J.
 
 4) *Bioconductor Workflow for Microbiome Data Analysis: from raw reads to community analyses*
-Ben J. Callahan1, Kris Sankaran1, Julia A. Fukuyama1, Paul J. McMurdie 
+Ben J. Callahan, Kris Sankaran, Julia A. Fukuyama, Paul J. McMurdie 
 
 ## Wednesday 8/21/19 
 
